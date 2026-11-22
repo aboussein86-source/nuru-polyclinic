@@ -71,7 +71,7 @@ const departments = {
     about: 'Huduma hizi zinapaswa kutolewa kwa faragha, heshima na bila ubaguzi. Kwa taarifa sahihi kuhusu huduma, miadi na utaratibu wa kliniki, wasiliana na kituo moja kwa moja.',
     services: ['Ushauri na taarifa za huduma za CTC', 'Matunzo na ufuatiliaji kulingana na utaratibu wa kituo', 'Msaada wa kupata taarifa kuhusu miadi na huduma'],
     image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=85',
-    images: ['images/ctc.jpeg', 'images/sis.jpeg'],
+    images: ['images/ctc.jpeg'],
     caption: 'Huduma za matunzo, tiba na ushauri'
   },
   dental: {
